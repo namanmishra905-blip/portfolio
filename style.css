@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef3f8;
+}
+
+.header {
+    background-color: #1f2933;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.header-left {
+    margin-right: 20px;
+}
+
+.profile-photo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid white;
+}
+
+.header-right h1 {
+    margin: 0;
+}
+
+.header-right p {
+    margin: 6px 0 0;
+}
+
+nav {
+    background-color: #374151;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+}
+
+section {
+    background-color: white;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 6px;
+    width: 45%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    margin-top: 0;
+}
+
+footer {
+    background-color: #1f2933;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-left {
+        margin: 0 0 10px 0;
+    }
+
+    section {
+        width: 90%;
+    }
+}
